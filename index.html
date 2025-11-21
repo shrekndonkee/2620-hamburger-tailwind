@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+
+    <title>Voidline Street-Wear</title>
+  </head>
+  <body class="min-h-screen flex flex-col ">
+    <div class="">
+   <header class="grid grid-cols-[auto_44px_44px_44px] sm:grid-cols-[auto_44px_44px] p-2 gap-2 border-b">
+    <img src="images/voidline-logo.svg" alt="Voidline Logo" width="80" height="45">
+    <a class="w-11 h-11 flex justify-around" href="#"><img class="w-4" src="images/person-circle.svg"></a>
+    <a class="w-11 h-11 flex justify-around" href="#"><img class="w-4" src="images/bag.svg"></a>
+    <a id ="hamburger"class="w-11 h-11 flex justify-around sm:hidden" href="#"><img class="w-4" src="images/burger-menu.svg"></a>
+   </header>
+    <nav id="primaryNav" class="bg-gray-200">
+<ul class="flex flex-col sm:flex-row sm:border-b">
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="#font" class="block py-2 px-3 hover:bg-white">Font Family Overrides</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="#breakpoint" class="block py-2 px-3 hover:bg-white">Breakpoints Overrides</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="#color" class="block py-2 px-3 hover:bg-white ">Color Overrides</a>
+</li>
+
+
+</ul>
+    </nav>
+    <main class="flex-grow  mx-auto px-2 ">
+
+      <h1 class="text-2xl text-myslateblue p-2 font-extrabold">Overriding Taiwlind Defaults</h1>
+      <div id="font">
+<h2 id="title" class="text-mywarmcoral">Font Family Overrides</h2>
+<p>Tailwind already comes with three font families that are already built in, those include sans, serif, and mono.</p>
+<img id="img1" src="images/taildwindfont.png" alt="Tailwind's font families">
+<p>We add our Google Fonts by including a couple of our links in the HTML header tag.</p>
+<img id="img2" src="images/google-font-links.png" alt="Google Fonts HTML Links">
+<p>Then we add an additional font family variable in our input.css file which is the source of all our styling in this website.</p>
+<img id="img3" src="images/input-var.png" alt="input.css font family variable">
+<p>In the HTML we add a class using the new font and variable name that we created like this.</p>
+<img id="img4" src="images/font-stack.png" alt="HTML class using new font family">
+<p class="font-stack">When applied it shall render like this.</p>
+</div>
+
+ <div id="breakpoint">
+<h2 id="title" class="text-mywarmcoral">Breakpoint Overrides</h2>
+<p>Tailwind comes with 5 built in media query breakpoints used to create responsive design.</p>
+<img id="img1" src="images/tailwind-breakpoints.png" alt="Tailwind's font families">
+<p>You can override any of these by creating a variable in your input.css file or any file that includes all of your styling. 
+  If they are not breaking when you want it to for example below, I'm changing the sm, small
+  screen breakpoint from 40rem (640px) to 32rem (512px).
+</p>
+<img id="img2" src="images/input-var.png" alt="Google Fonts HTML Links">
+</div>
+
+
+
+<div id="color">
+<h2 id="title" class="text-mywarmcoral">Color Overrides</h2>
+<p>Tailwind comes with many diffent colors as default but it's important in good design practice to stick to a strict color palette,
+  to make that easier its best to have your own custom color variables that you can use throughout your project. For example we may have a color palette of these colors below.
+</p>
+<img id="img1" src="images/colorpalette.png" alt="Tailwind's font families">
+<p>It is also great to have a series of grey colors for things such as card borders, and shadows to compliment the color scheme you are using.
+  So in additon to my color palette above I have also added these grey colors to my custom color variables.
+</p>
+<img id="img2" src="images/color-var.png" alt="Google Fonts HTML Links">
+<img id="img2" src="images/colorthumbnail.png" alt="Google Fonts HTML Links">
+</div>
+
+
+
+
+    </main>
+    </div>
+    <footer class=" bg-black text-mygrey-0 text-center p-2 mt-auto">©<span id="year"></span> Alan Martinez-Diaz • DWDD 2620</footer>
+  </body>
+
+  <script src="navigation.js" type="module"></script>
+  <script>
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</html>
